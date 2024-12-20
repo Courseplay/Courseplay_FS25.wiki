@@ -14,12 +14,12 @@
 6. Post the *complete* game log:
     1. You can find it in the following directory:
         - **Windows** (_7 and above_):<br />
-	  `C:\Users\[YOUR USER NAME]\Documents\My Games\FarmingSimulator2022\log.txt`
+	  `C:\Users\[YOUR USER NAME]\Documents\My Games\FarmingSimulator2025\log.txt`
         - **Mac:**
             - *Mac OS X Download/DVD/Steam-Version:*<br />
-        `/Users/[YOUR USER NAME]/Library/Application Support/FarmingSimulator2022/log.txt`
+        `/Users/[YOUR USER NAME]/Library/Application Support/FarmingSimulator2025/log.txt`
             - *Mac OS X AppStore-Version (Mac OS X 10.7 and newer):*<br />
-        `/Users/<your username>/Library/Containers/com.focus-home.farmingsim2022/Data/Library/Application Support/FarmingSimulator2019/log.txt`
+        `/Users/<your username>/Library/Containers/com.focus-home.farmingsim2022/Data/Library/Application Support/FarmingSimulator2025/log.txt`
     2. Upload the log:<br />
      Go to [Gist](https://gist.github.com/) or [Pastebin](http://pastebin.com/), and add your log content by either using copy and paste, or dragging the log.txt file into the text area *(Gist only)*.
     3. Post the link to your log in the issue.
